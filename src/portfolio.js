@@ -25,8 +25,8 @@ const projects = [
     description:
       'A gamified learning prototype inspired by BBC Bitesize: adopt one of 12 pets, complete short KS2 Maths, English and Science quizzes, and earn coins to spend on food, clothes and equipment. Offers two age-tailored experiences (colourful SVG pets for ages 5–10, Blender-rendered low-poly pets for ages 11–16) and a 3D Three.js adventure island with subject landmarks, boss battles and keyboard/screen-reader accessible travel.',
     stack: ['React', 'TypeScript', 'Vite', 'Three.js', 'Blender', 'Vitest'],
-    sourceCode: 'https://github.com/ZidanCorson/bitesize-pet',
-    livePreview: 'https://bitesize-pet.vercel.app/',
+    sourceCode: '',
+    livePreview: '',
     video: `${process.env.PUBLIC_URL}/bitesize-pet-demo.mp4`,
   },
   {
