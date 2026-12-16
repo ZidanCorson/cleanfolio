@@ -21,12 +21,13 @@ const projects = [
   // projects can be added an removed
   // if there are no projects, Projects section won't show up
   {
-    name: 'IELTS Speaking Coach — AI Speaking Examiner',
+    name: 'Bitesize Learning Pets — Gamified KS2 Learning',
     description:
-      'Get a higher IELTS speaking band with your own AI examiner. Speak your answer and get instant band scores across all four IELTS criteria (fluency, lexical resource, grammar, pronunciation), see a band-8 rewrite of your own answer, build a personal vocabulary bank, and practise Part 1, 2 and 3 questions with prep timers and full mock tests.',
-    stack: ['React', 'TypeScript', 'Vite', 'Express', 'Neon (Postgres)', 'Gemini API'],
-    sourceCode: 'https://github.com/ZidanCorson/Ielts-speaking',
-    livePreview: 'https://ielts-speaking-bot.vercel.app/',
+      'A gamified learning prototype inspired by BBC Bitesize: adopt one of 12 pets, complete short KS2 Maths, English and Science quizzes, and earn coins to spend on food, clothes and equipment. Offers two age-tailored experiences (colourful SVG pets for ages 5–10, Blender-rendered low-poly pets for ages 11–16) and a 3D Three.js adventure island with subject landmarks, boss battles and keyboard/screen-reader accessible travel.',
+    stack: ['React', 'TypeScript', 'Vite', 'Three.js', 'Blender', 'Vitest'],
+    sourceCode: 'https://github.com/ZidanCorson/bitesize-pet',
+    livePreview: 'https://bitesize-pet.vercel.app/',
+    video: `${process.env.PUBLIC_URL}/bitesize-pet-demo.mp4`,
   },
   {
     name: 'IELTS Listening Pro — Diagnostic Listening Practice',
@@ -55,7 +56,7 @@ const projects = [
   {
     name: 'Baobaby Bao & Coffee Marketing Website - React',
     description:
-      'I led the end-to-end development of Baobaby’s marketing website, a vibrant React-based web application built to showcase a local food brand in Gosforth. The project featured a custom gallery, interactive menus, and a seamless user experience, with TypeScript and modular CSS used to support maintainability and scalability. I was responsible for UI design, implementation, deployment, responsive behavior, component architecture, and version control using Git and GitHub.',
+      'I led the end-to-end development of Baobaby’s marketing website, a vibrant React app showcasing a local food brand in Gosforth. It features a custom gallery, interactive menus and a fully responsive design. I handled UI design, component architecture, implementation, deployment and version control with Git and GitHub.',
     stack: ['React', 'Vite', 'Tailwind CSS', 'OpenAI API'],
     sourceCode: 'https://github.com/ZidanCorson/Baobaby-react',
     livePreview: 'https://baobaby-react.vercel.app/',

@@ -1,6 +1,7 @@
 import uniqid from 'uniqid'
 import GitHubIcon from '@material-ui/icons/GitHub'
 import LaunchIcon from '@material-ui/icons/Launch'
+import PlayCircleOutlineIcon from '@material-ui/icons/PlayCircleOutline'
 import './ProjectContainer.css'
 
 const ProjectContainer = ({ project }) => (
@@ -35,6 +36,18 @@ const ProjectContainer = ({ project }) => (
         className='link link--icon'
       >
         <LaunchIcon />
+      </a>
+    )}
+
+    {project.video && (
+      <a
+        href={project.video}
+        target='_blank'
+        rel='noreferrer'
+        aria-label='demo video'
+        className='link link--icon'
+      >
+        <PlayCircleOutlineIcon />
       </a>
     )}
   </div>
